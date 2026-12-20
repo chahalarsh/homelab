@@ -20,7 +20,7 @@ A personal homelab for self-hosted media, email, automation, and development, po
 | Component | Spec |
 |---|---|
 | Machine | `HP Pavilion 15 cs 3006tx`  |
-| Host OS | `Fedora Workstation 44` |
+| Host OS | `Fedora Workstation 45` |
 | CPU | `Intel i5 1035G1` |
 | iGPU| `Intel Iris Plus`|
 | dGPU | `Nvidia MX250`|
