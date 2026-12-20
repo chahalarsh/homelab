@@ -1,16 +1,17 @@
 # Homelab
 
-Personal infrastructure for self-hosted services: virtualization, media management, workflow automation, and version control. Runs on a single personal PC — no dedicated server hardware. VirtualBox handles virtualization instead of a bare-metal hypervisor like Proxmox.
+A personal homelab for self-hosted media, email, automation, and development, powered by Docker.
 
 ## Services
-| Logo | Service | Purpose |
-|:---:|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/virtualbox.svg" width="20" height="20"> | [VirtualBox](https://www.virtualbox.org/) | Hosted hypervisor for running service VMs on a personal PC |
-| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/casaos.svg" width="20" height="20"> | [CasaOS](https://www.casaos.io/) | Dashboard and app management |
-| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg" width="20" height="20"> | [n8n](https://n8n.io/) | Workflow automation |
-| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/immich.svg" width="20" height="20"> | [Immich](https://immich.app/) | Photo/video backup and management |
-| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/jellyfin.svg" width="20" height="20"> | [Jellyfin](https://jellyfin.org/) | Media server (movies, TV, music) |
-| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitlab.svg" width="20" height="20"> | [GitLab CE](https://about.gitlab.com/) | Git hosting and CI/CD |
+| Service | Purpose |
+|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/virtualbox.svg" width="20" height="20" style="vertical-align: middle"> [VirtualBox](https://www.virtualbox.org/) | Hosted hypervisor for running service VMs on a personal PC |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/docker.svg" width="20" height="20" style="vertical-align: middle"> [Docker](https://www.docker.com/) | Container platform for deploying and managing services |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg" width="20" height="20" style="vertical-align: middle"> [n8n](https://n8n.io/) | Workflow automation |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/immich.svg" width="20" height="20" style="vertical-align: middle"> [Immich](https://immich.app/) | Photo/video backup and management |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/jellyfin.svg" width="20" height="20" style="vertical-align: middle"> [Jellyfin](https://jellyfin.org/) | Media server (movies, TV, music) |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/gitlab.svg" width="20" height="20" style="vertical-align: middle"> [GitLab CE](https://about.gitlab.com/) | Git hosting and CI/CD |
+| <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/mailcow.svg" width="20" height="20" style="vertical-align: middle"> [mailcow](https://mailcow.email/) | Self-hosted email server |
 
 
 
